@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/data/dialogue.ts","./src/scenes/aceofshadowsscene.ts","./src/scenes/magicwordsscene.ts","./src/scenes/phoenixflamescene.ts","./src/ui/emojitext.ts","./src/ui/fpscounter.ts","./src/ui/menuoverlay.ts","./src/utils/scenemanager.ts","./src/utils/fullscreen.ts","./src/utils/responsive.ts"],"version":"5.9.3"}
